@@ -42,42 +42,35 @@ export default function Home() {
         <div className="about reveal">
           <div className="about-text">
             <p>
-              Hi, I&apos;m <strong>Jonathan Helvey</strong>, a <strong className="accent">software engineer</strong> who
-              loves building interactive, animated, responsive web apps. I come from a background in the{' '}
+              Hi, I&apos;m <strong>Jonathan Helvey</strong>, a <strong className="accent">software engineer</strong>. I
+              come from a background in the{' '}
               <span className="arts">
                 <span>a</span>
                 <span>r</span>
                 <span>t</span>
                 <span>s</span>
-              </span>{' '}
-              and brought that creativity to software. The browser is my canvas.
+              </span>
+              , and it still shows: I care a lot about how things look, move and feel on screen. The browser is my
+              canvas.
             </p>
             <p>
-              By day I&apos;m a software engineer on an enterprise team, building and maintaining production web
-              applications, the APIs behind them and search with Elasticsearch.
+              By day I&apos;m a software engineer at <strong>NCS</strong>. On my own time I build{' '}
+              <a href="https://trendwake.com/">TrendWake</a>, a trading-ideas platform. It&apos;s just me on that one,
+              so I do all of it: the front end, the API, the database, payments and keeping it all running.
             </p>
             <p>
-              On my own time I build <a href="https://trendwake.com/">TrendWake</a>, a trading-ideas platform I designed
-              and run end to end: the React front end, the PHP/Symfony API, PostgreSQL, payments, infrastructure and
-              deploys.
+              AI is a big part of how I work, and I enjoy it. Coding agents help me plan, build, review and test. I
+              treat them like a very fast pair programmer: I set the direction, review every change and own what ships.
+              I like building AI into products too. TrendWake uses it to review trades and sum up the market, and you
+              can even connect your own AI assistant to your account.
             </p>
             <p>
-              <strong>I build with AI every day.</strong> AI coding agents like Claude Code are part of my daily
-              workflow for planning, building, reviewing and testing. I treat them like a very fast pair programmer: I
-              set the direction, review every change and own what ships. I also build AI into products. TrendWake has
-              LLM-powered trade reviews and market summaries, plus an MCP server that lets people connect their own AI
-              assistants to their account.
+              Before NCS I spent four years as Lead Full Stack Developer at Upper Limits Midwest, building their Magento
+              2 store and making it a lot faster. Before that I was at agnoStack, a startup making an e-commerce plugin
+              for Zendesk, and I freelanced around Chicago, building sites for actors and small businesses.
             </p>
             <p>
-              Before that I spent four years as Lead Full Stack Developer at Upper Limits Midwest, building and speeding
-              up its Magento 2 e-commerce platform, including Elasticsearch product search. Earlier I worked at
-              agnoStack, a startup building an omni-channel plugin for Zendesk, integrating Magento, BigCommerce and
-              Stripe APIs and building internal dashboards. I also freelanced in the Chicago area, building sites for
-              actors and small businesses.
-            </p>
-            <p>
-              I&apos;m a graduate of <strong>Fullstack Academy</strong>, an intensive coding bootcamp covering Node.js,
-              Express, React, Redux and PostgreSQL, along with computer science fundamentals.
+              I started out teaching myself to code in 2017, then went all in at <strong>Fullstack Academy</strong>.
             </p>
           </div>
         </div>
