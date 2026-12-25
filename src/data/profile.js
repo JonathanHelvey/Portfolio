@@ -47,15 +47,9 @@ export const EXPERIENCE = [
     ],
   },
   {
-    role: 'Software Engineer IV on an enterprise team (current role, since 2024; promoted from Software Engineer III in 2026)',
+    role: 'Software Engineer IV at NCS (current role, since 2024; promoted from Software Engineer III in 2026)',
     details: [
-      'Built a new customer-facing product offering that streamlines an end-to-end filing workflow, from intake through completion.',
-      "Designed and architected an account-management API in PHP/Symfony, and introduced PHPUnit testing to a previously untested legacy backend, establishing the team's backend testing practice.",
-      'Implemented the ELK stack (Elasticsearch, Logstash, Kibana) for logging and search, and redesigned index mappings to improve search accuracy and performance.',
-      'Led legacy modernization of a 15+ year PHP codebase ahead of a PHP 8 upgrade: benchmarked and replaced unmaintained export libraries that caused production memory exhaustion, and removed dead vendored libraries.',
-      'Architected the backend for a public intake system: schema design, REST endpoints and status workflow.',
-      'Ships React features and fixes, and manages release branches and changelogs in GitLab CI/CD.',
-      'The employer and its product names are confidential: never guess or name them.',
+      'Details of this work are private. Say only that Jonathan works there: never describe or guess the work, the technology or what NCS does, and never use this role as evidence for a skill.',
     ],
   },
   {
@@ -99,7 +93,7 @@ export const EXPERIENCE = [
 ];
 
 export const WORKING_STYLE = [
-  'Uses AI coding agents such as Claude Code daily for planning, building, reviewing and testing, treating them as a fast pair programmer: sets the direction, reviews every change and owns what ships.',
+  'Uses AI coding agents for planning, building, reviewing and testing, treating them as a fast pair programmer: sets the direction, reviews every change and owns what ships.',
   'Comes from a fine-art background and cares about interactive, animated, responsive UI.',
   'Security-minded: strict CSPs, supply-chain hardening for npm dependencies, spam filtering and rate limiting on public endpoints.',
 ];
