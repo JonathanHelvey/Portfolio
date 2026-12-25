@@ -1,6 +1,6 @@
 import linkedin from '../assets/social/linkedin-logo.png';
 import github from '../assets/social/github.png';
-import x from '../assets/social/twitter.png';
+import x from '../assets/social/x.svg';
 import medium from '../assets/social/medium.png';
 import dev from '../assets/social/dev.svg';
 
