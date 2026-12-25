@@ -45,7 +45,7 @@ export const PROJECTS = [
     title: "Pop'n Spots",
     description: 'Desktop and mobile city guide. See how busy a location is before you go out!',
     tech: ['React', 'Redux', 'Firebase', 'JavaScript', 'CSS3', 'HTML5'],
-    demo: 'https://bluebubbles-998d5.firebaseapp.com/',
+    demo: null,
     source: 'https://github.com/capstone-bluebubbles/Pop-n-Spots',
   },
   {
